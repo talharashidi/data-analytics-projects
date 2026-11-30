@@ -4,6 +4,19 @@
 
 This project examines state-level cost and frequency patterns across seven NOAA/NCEI billion-dollar disaster categories from 1980–2024. The Excel workbook is the finished analytical product. The R script is the reproducible data-preparation workflow that supports the workbook.
 
+## Key findings
+
+The following highlights are taken from the supplied Excel workbook (1980–2024; cost in 2024 CPI-adjusted USD millions). More detail and interpretation notes are in [`docs/key_findings.md`](docs/key_findings.md).
+
+- **Tropical cyclones dominate cumulative cost:** $1.543 trillion, or **52.9%** of the workbook's summed jurisdiction-level cost total. Severe storms contribute 17.6% and drought 12.6%.
+- **Severe storms dominate frequency:** 1,743 summed state-level counts, or **49.3%** of the 3,539 total jurisdiction-level counts. Drought is next at 15.3%.
+- **Highest cumulative cost jurisdictions:** Florida (**$452.1B**), Texas (**$436.1B**), and Louisiana (**$314.6B**).
+- **Highest summed frequency jurisdictions:** Texas (**190**), Georgia (**134**), and Illinois (**128**).
+- **Cost and frequency rankings diverge:** Florida ranks first in cost but 19th in frequency; California ranks fourth in cost but 30th in frequency.
+- **Peril profiles vary:** Tropical cyclones account for 93.5% of Florida's cumulative cost, while wildfires account for 64.6% of California's.
+
+**Important counting distinction:** The workbook also reports 403 billion-dollar events affecting the United States. The 3,539 frequency figure is the sum of state-level counts, so an event affecting multiple states can appear in multiple jurisdiction counts. It is not a count of distinct national events.
+
 ## Project objective
 
 Prepare and analyze state-by-peril disaster cost and frequency data, then present the comparisons, calculations, rankings, and visual summaries in a single Excel workbook.
@@ -39,7 +52,9 @@ noaa-billion-dollar-disasters/
 │   └── processed/                                  # generated CSV inputs; not committed
 ├── docs/
 │   ├── data_dictionary.md
-│   └── excel_workbook_transformations.md
+│   ├── excel_workbook_transformations.md
+│   ├── key_findings.md
+│   └── workflow.md
 ├── .gitignore
 ├── LICENSE
 └── README.md
